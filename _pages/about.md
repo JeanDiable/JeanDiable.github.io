@@ -25,6 +25,7 @@ My primary areas of research interest include federated learning, computer visio
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Two papers published in **Scientific Reports** in 2026!
 - *2026.05*: &nbsp;🎉🎉 Selected as **Gold Reviewer** by ICML 2026!
 - *2026.05*: &nbsp;🎉🎉 One paper accepted by **ICML 2026**! See you in Seoul!
 - *2026.03*: &nbsp;🎉🎉 One paper accepted by **CVIU**!
@@ -102,13 +103,31 @@ IEEE International Conference on Acoustics, Speech and Signal Processing **(ICAS
 </div>
 </div>
 
+- **[New method for hrHPV screening using the DeepHPV model: a multicenter study](https://doi.org/10.1038/s41598-026-83014-3)**
+
+  Zhijun Hu, Ling Ma, **Suizhi Huang**, Jie Zhai, Anyue Wu, Ding Yue, Wen Di, Hongtao Lu, Lihua Qiu
+
+  **Scientific Reports** 2026
+
+- **[Cervi-LLM for real time colposcopy lesion detection and interpretable diagnosis](https://doi.org/10.1038/s41598-026-52432-8)**
+
+  Zhijun Hu, Ling Ma, **Suizhi Huang**, Yingting Wei, Liying Gu, Zubei Hong, Yue Ding, Anyue Wu, Wen Di, Hongtao Lu, Lihua Qiu
+
+  **Scientific Reports** 2026
+
+- **[MORE: Multi-Organ Medical Image REconstruction Dataset](https://doi.org/10.1145/3746027.3758233)**
+
+  Shaokai Wu, Yapan Guo, Yanbiao Ji, Jing Tong, Yuxiang Lu, Mei Li, **Suizhi Huang**, Yue Ding, Hongtao Lu
+
+  ACM International Conference on Multimedia **(ACMMM) 2025 Dataset Track**
+
 - **[BECAME: BayEsian Continual Learning with Adaptive Model MErging](https://arxiv.org/abs/2504.02666)**
   
   Mei Li, Yuxiang Lu, Qinyan Dai, **Suizhi Huang**, Yue Ding, Hongtao Lu
   
   International Conference on Machine Learning **(ICML) 2025**
 
-- **[Differentiable Gaussian Representation for Incomplete CT Reconstruction](https://arxiv.org/abs/2411.04844)**
+- **[Discretized Gaussian Representation for Tomographic Reconstruction](https://arxiv.org/abs/2411.04844)**
   
   Shaokai Wu, Yuxiang Lu, Wei Ji, **Suizhi Huang**, Fengyu Yang, Shalayiding Sirejiding, Qichen He, Jing Tong, Yanbiao Ji, Yue Ding, Hongtao Lu
   
