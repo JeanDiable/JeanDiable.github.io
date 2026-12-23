@@ -59,7 +59,7 @@ My primary areas of research interest include federated learning, computer visio
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/icml2026.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**[TextResNet: Decoupling and Routing Optimization Signals in Compound AI Systems via Deep Residual Tuning](https://arxiv.org/abs/2602.08306)**
+**[TextResNet: Decoupling and Routing Optimization Signals in Compound AI Systems via Deep Residual Tuning](https://proceedings.mlr.press/v306/huang26aa.html)**
 
 **Suizhi Huang**, Mei Li, Han Yu, Xiaoxiao Li
 
@@ -121,15 +121,15 @@ IEEE International Conference on Acoustics, Speech and Signal Processing **(ICAS
 
   ACM International Conference on Multimedia **(ACMMM) 2025 Dataset Track**
 
-- **[BECAME: BayEsian Continual Learning with Adaptive Model MErging](https://arxiv.org/abs/2504.02666)**
+- **[BECAME: BayEsian Continual Learning with Adaptive Model MErging](https://proceedings.mlr.press/v267/li25bk.html)**
   
   Mei Li, Yuxiang Lu, Qinyan Dai, **Suizhi Huang**, Yue Ding, Hongtao Lu
   
   International Conference on Machine Learning **(ICML) 2025**
 
-- **[Discretized Gaussian Representation for Tomographic Reconstruction](https://arxiv.org/abs/2411.04844)**
+- **[Discretized Gaussian Representation for Tomographic Reconstruction](https://doi.org/10.1109/ICCV51701.2025.02325)**
   
-  Shaokai Wu, Yuxiang Lu, Wei Ji, **Suizhi Huang**, Fengyu Yang, Shalayiding Sirejiding, Qichen He, Jing Tong, Yanbiao Ji, Yue Ding, Hongtao Lu
+  Shaokai Wu, Yuxiang Lu, Yapan Guo, Wei Ji, **Suizhi Huang**, Fengyu Yang, Shalayiding Sirejiding, Qichen He, Jing Tong, Yanbiao Ji, Yue Ding, Hongtao Lu
   
   International Conference on Computer Vision, **(ICCV) 2025**
 
