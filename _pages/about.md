@@ -70,7 +70,7 @@ International Conference on Machine Learning **(ICML) 2026**
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src='images/EquiGen.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**[Few-shot Implicit Function Generation via Equivariance](https://arxiv.org/abs/2501.01601)**
+**[Few-shot Implicit Function Generation via Equivariance](https://openaccess.thecvf.com/content/CVPR2025/html/Huang_Few-shot_Implicit_Function_Generation_via_Equivariance_CVPR_2025_paper.html)**
 
 **Suizhi Huang**, Xingyi Yang, Hongtao Lu, Xinchao Wang
 
@@ -137,7 +137,7 @@ IEEE International Conference on Acoustics, Speech and Signal Processing **(ICAS
 
   Mei Li, Huayi Zhou, **Suizhi Huang**, Yuxiang Lu, Yue Ding, Hongtao Lu
 
-  Computer Vision and Image Understanding, **(CVIU)**
+  Computer Vision and Image Understanding, **(CVIU) 2026**
 
 - **[Towards personalized federated multi-scenario multi-task recommendation](https://dl.acm.org/doi/abs/10.1145/3701551.3703523)**
 
@@ -153,7 +153,7 @@ IEEE International Conference on Acoustics, Speech and Signal Processing **(ICAS
 
 - **[Task Indicating Transformer for Task-conditional Dense Predictions](https://ieeexplore.ieee.org/abstract/document/10445743/)**
   
-  Yuxiang Lu, Shalayiding Sirejiding, Yue Ding, Bayram Bayramli, **Suizhi Huang**, Hongtao Lu
+  Yuxiang Lu, Shalayiding Sirejiding, Bayram Bayramli, **Suizhi Huang**, Yue Ding, Hongtao Lu
   
   IEEE International Conference on Acoustics, Speech and Signal Processing **(ICASSP) 2024 Oral**
 
